@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:23:49.787Z",
+  "generated_at": "2026-12-07T11:30:31.452Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -108,7 +108,7 @@
       "url": "https://www.deep-ml.com/problems/1",
       "path": "problems/0001-matrix-vector-dot-product",
       "first_solved_at": "2026-12-07T11:23:49.153Z",
-      "last_pushed_at": "2026-12-07T11:23:49.153Z",
+      "last_pushed_at": "2026-12-07T11:30:30.096Z",
       "language": "python",
       "lines": 13
     }
